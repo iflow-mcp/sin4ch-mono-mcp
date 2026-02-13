@@ -1,0 +1,14 @@
+LICENSE
+README.md
+pyproject.toml
+iflow_mcp_sin4ch_mono_banking_mcp.egg-info/PKG-INFO
+iflow_mcp_sin4ch_mono_banking_mcp.egg-info/SOURCES.txt
+iflow_mcp_sin4ch_mono_banking_mcp.egg-info/dependency_links.txt
+iflow_mcp_sin4ch_mono_banking_mcp.egg-info/entry_points.txt
+iflow_mcp_sin4ch_mono_banking_mcp.egg-info/requires.txt
+iflow_mcp_sin4ch_mono_banking_mcp.egg-info/top_level.txt
+mono_banking_mcp/__init__.py
+mono_banking_mcp/database.py
+mono_banking_mcp/mono_client.py
+mono_banking_mcp/server.py
+tests/test_mono_banking.py

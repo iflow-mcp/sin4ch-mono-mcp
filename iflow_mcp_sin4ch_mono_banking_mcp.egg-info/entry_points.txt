@@ -1,0 +1,2 @@
+[console_scripts]
+mono-banking-mcp-server = mono_banking_mcp.server:main
